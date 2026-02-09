@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 export function Logo({
@@ -10,21 +11,19 @@ export function Logo({
   return (
     <div
       className={cn(
-        "flex items-center justify-center rounded-full bg-card font-bold text-primary-foreground shadow-inner",
+        "relative flex items-center justify-center rounded-full bg-card font-bold text-primary-foreground shadow-inner overflow-hidden",
         size === "lg"
-          ? "h-28 w-28 border-[6px] border-primary/20"
+          ? "h-36 w-36 border-[6px] border-primary/20"
           : "h-14 w-14 border-2 border-primary/20",
         className
       )}
     >
-      <span
-        className={cn(
-          "bg-gradient-to-br from-primary to-blue-600 bg-clip-text text-transparent",
-          size === "lg" ? "text-5xl" : "text-2xl"
-        )}
-      >
-        TQ
-      </span>
+      <Image
+        src="https://i.ibb.co/xSVvxCq6/IMG-4135.jpg"
+        alt="THEUQP Logo"
+        fill
+        className="object-cover"
+      />
     </div>
   );
 }
