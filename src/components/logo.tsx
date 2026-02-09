@@ -19,7 +19,7 @@ export function Logo({
     >
       <span
         className={cn(
-          "bg-gradient-to-br from-primary to-purple-400 bg-clip-text text-transparent",
+          "bg-gradient-to-br from-primary to-blue-600 bg-clip-text text-transparent",
           size === "lg" ? "text-5xl" : "text-2xl"
         )}
       >
