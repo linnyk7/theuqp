@@ -37,12 +37,13 @@ export default function LoginScreen({ onLogin }: LoginScreenProps) {
   };
 
   return (
-    <main className="flex min-h-screen w-full flex-col items-center justify-center bg-background p-4">
+    <main className="flex min-h-screen w-full flex-col items-center justify-center p-4">
       <Card
         className={cn(
-          "w-full max-w-sm border-primary/20 bg-card/80 backdrop-blur-sm shadow-xl shadow-primary/5",
+          "w-full max-w-sm border-primary/20 bg-card/80 backdrop-blur-sm shadow-2xl shadow-primary/10",
           error && "animate-shake"
         )}
+        onAnimationEnd={() => setError(false)}
       >
         <CardHeader className="items-center">
           <Logo />
@@ -56,7 +57,7 @@ export default function LoginScreen({ onLogin }: LoginScreenProps) {
             <User className="absolute left-3 h-5 w-5 text-muted-foreground" />
             <Input
               placeholder="Usuário"
-              className={cn("pl-10", error && "border-destructive")}
+              className={cn("pl-10", error && "border-destructive ring-destructive/50 ring-2")}
               value={usuario}
               onChange={(e) => setUsuario(e.target.value)}
             />
@@ -66,9 +67,14 @@ export default function LoginScreen({ onLogin }: LoginScreenProps) {
             <Input
               type="password"
               placeholder="Senha"
-              className={cn("pl-10", error && "border-destructive")}
+              className={cn("pl-10", error && "border-destructive ring-destructive/50 ring-2")}
               value={senha}
               onChange={(e) => setSenha(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  handleLoginClick();
+                }
+              }}
             />
           </div>
           {error && (

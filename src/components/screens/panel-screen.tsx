@@ -27,7 +27,7 @@ export default function PanelScreen() {
   );
 
   return (
-    <main className="min-h-screen w-full bg-background bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/10 via-background to-background">
+    <main className="min-h-screen w-full">
       <div className="mx-auto w-full max-w-md p-4">
         <header className="flex flex-col items-center py-8 text-center">
           <Logo size="sm" />

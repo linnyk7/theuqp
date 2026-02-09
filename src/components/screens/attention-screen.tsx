@@ -21,8 +21,8 @@ export default function AttentionScreen({ onConfirm }: AttentionScreenProps) {
   const [accepted, setAccepted] = useState(false);
 
   return (
-    <main className="flex min-h-screen w-full flex-col items-center justify-center bg-background p-4">
-      <Card className="w-full max-w-sm border-primary/20 bg-card/80 backdrop-blur-sm shadow-xl shadow-primary/5">
+    <main className="flex min-h-screen w-full flex-col items-center justify-center p-4">
+      <Card className="w-full max-w-sm border-primary/20 bg-card/80 backdrop-blur-sm shadow-2xl shadow-primary/10">
         <CardHeader className="items-center text-center">
           <TriangleAlert className="h-12 w-12 text-primary drop-shadow-[0_0_10px_hsl(var(--primary))]" />
           <CardTitle className="pt-4 text-3xl font-bold tracking-tight">
